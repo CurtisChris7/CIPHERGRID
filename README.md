@@ -7,7 +7,7 @@ Christopher Curtis, Victor Fragoso, and Saiph Savage
 
 **Dataset:** [Hugging Face](https://huggingface.co/datasets/AnonCC7/CIPHERGRID)
 
-**Paper:** [Link Posted Upon Publication]
+**Paper:** [Open Review](https://openreview.net/forum?id=Xw2kQScdD6)
 
 CIPHERGRID is a multimodal rule-inference and path-finding benchmark. A model must infer a latent symbolic vocabulary from fixed text-and-image demonstrations, decode a new grid world, apply the game rules, plan a valid route, and return the solution in the same encoded action language.
 
